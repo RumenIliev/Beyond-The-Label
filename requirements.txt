@@ -1,0 +1,10 @@
+torch
+transformers
+accelerate
+rapidfuzz
+pandas
+requests
+Pillow
+huggingface_hub
+pyarrow
+ipython
