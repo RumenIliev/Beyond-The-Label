@@ -15,8 +15,8 @@ Beyond-The-Label/
 |-- data/
 |     |-- qwen_evaluation_samples.csv
 |-- results/
-|     |-- qwen_results_50_images.csv
 |     |-- qwen_quality_50_images.csv
+|     |-- qwen_results_50_images.csv
 |     |-- qwen_timing_50_images.csv
 |-- report/
       |-- beyond_the_label.pdf
