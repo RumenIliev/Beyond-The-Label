@@ -1,7 +1,7 @@
 # Beyond-The-Label
 Multimodal Generative AI for Cosmetic Ingredient Extraction and Analysis
 
-### Product Structure:
+### Structure:
 ```
 Beyond-The-Label/
 |-- README.md
