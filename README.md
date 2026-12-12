@@ -6,6 +6,7 @@ Multimodal Generative AI for Cosmetic Ingredient Extraction and Analysis
 Beyond-The-Label/
 |-- README.md
 |-- LICENSE
+|-- .gitignore
 |-- requirements.txt
 |-- notebooks/
 |     |-- cosmetic_label_analysis.ipynb
