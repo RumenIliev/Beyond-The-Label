@@ -1,0 +1,142 @@
+[
+  {
+    "id": 386,
+    "name": "Oenothera Biennis Oil",
+    "irritancy": 1,
+    "comedogenicity": 0,
+    "reasoning": "Oenothera Biennis Oil is generally considered a gentle emollient. It is often used in skincare products for its moisturizing and soothing properties. While it may not be a comedogenic ingredient, its potential to be comedogenic is low, as it is a natural oil with a low comedogenic potential."
+  },
+  {
+    "id": 954,
+    "name": "Sodium Chondroitin Sulfate",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Sodium chondroitin sulfate is a naturally occurring glycosaminoglycan found in cartilage. It is generally considered safe for topical use and has not been associated with significant irritation or comedogenic effects."
+  },
+  {
+    "id": 292,
+    "name": "Cholesterol",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Cholesterol is a naturally occurring lipid found in the skin. It is generally considered safe and well-tolerated by the skin. It has emollient and skin conditioning properties, but it is not known to be comedogenic or irritating."
+  },
+  {
+    "id": 2246,
+    "name": "Caprylic Acid",
+    "irritancy": 1,
+    "comedogenicity": 0,
+    "reasoning": "Caprylic acid is a fatty acid with a low molecular weight. It is generally considered to be a mild and non-irritating ingredient. It is also not known to clog pores."
+  },
+  {
+    "id": 1632,
+    "name": "Papain",
+    "irritancy": 2,
+    "comedogenicity": 1,
+    "reasoning": "Papain is a proteolytic enzyme derived from papaya. It is generally considered to be a mild irritant and has a low comedogenic potential. However, individual sensitivities may vary."
+  },
+  {
+    "id": 2836,
+    "name": "Propylene Glycol Dicaprylate/\u200bDicaprate",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Propylene glycol dicaprylate/dicaprate is a widely used emollient known for its moisturizing and smoothing properties. It is generally considered safe for use in cosmetic products and has not been associated with significant irritation or comedogenic effects."
+  },
+  {
+    "id": 530,
+    "name": "Ethylhexyl Salicylate",
+    "irritancy": 1,
+    "comedogenicity": 2,
+    "reasoning": "Ethylhexyl salicylate is a known UV absorber and filter. While generally considered safe, it can cause mild irritation in some individuals, particularly those with sensitive skin. Its comedogenic potential is moderate, as it can potentially clog pores, but it is not considered a strong comedogenic ingredient."
+  },
+  {
+    "id": 5,
+    "name": "Polysorbate 20",
+    "irritancy": 1,
+    "comedogenicity": 1,
+    "reasoning": "Polysorbate 20 is a non-ionic surfactant that is generally considered to be safe for use in cosmetics. However, it can cause mild irritation in some individuals, particularly those with sensitive skin. It is also known to have a comedogenic potential, meaning it can clog pores in some individuals."
+  },
+  {
+    "id": 1226,
+    "name": "Ci 77007",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Ci 77007, also known as Ultramarine, is a synthetic inorganic pigment. It is generally considered safe for cosmetic use and is not known to cause irritation or clog pores."
+  },
+  {
+    "id": 60,
+    "name": "Helianthus Annuus Seed Oil",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Helianthus Annuus Seed Oil is a plant-derived oil known for its emollient and moisturizing properties. It is generally well-tolerated and considered non-comedogenic, meaning it is unlikely to clog pores."
+  },
+  {
+    "id": 93,
+    "name": "Polysorbate 80",
+    "irritancy": 1,
+    "comedogenicity": 1,
+    "reasoning": "Polysorbate 80 is a non-ionic surfactant that can be comedogenic, potentially leading to clogged pores. It is also known to be a mild irritant, though its potential for causing irritation is generally low at typical concentrations used in cosmetics."
+  },
+  {
+    "id": 34,
+    "name": "Triethanolamine",
+    "irritancy": 1,
+    "comedogenicity": 0,
+    "reasoning": "Triethanolamine is generally considered a low-irritant ingredient. It is a buffering agent and emulsifier, and its comedogenic potential is low. However, some individuals may experience mild irritation."
+  },
+  {
+    "id": 142,
+    "name": "Dimethicone",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Dimethicone is a silicone oil known for its excellent emollient and smoothing properties. It is generally considered non-irritating and non-comedogenic, meaning it does not clog pores. Its low molecular weight and hydrophobic nature make it suitable for use in a wide range of cosmetic formulations."
+  },
+  {
+    "id": 2185,
+    "name": "Orbignya Oleifera Seed Oil",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Orbignya Oleifera Seed Oil is a plant-derived oil known for its emollient properties. It is generally considered to be non-irritating and non-comedogenic, making it suitable for sensitive skin."
+  },
+  {
+    "id": 1197,
+    "name": "Cetyl Acetate",
+    "irritancy": 1,
+    "comedogenicity": 0,
+    "reasoning": "Cetyl acetate is a fatty acid ester that is generally considered to be a mild emollient. It is not known to be comedogenic, but its potential for irritation is moderate due to its potential to cause skin sensitization in some individuals."
+  },
+  {
+    "id": 92,
+    "name": "Tocopheryl Acetate",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Tocopheryl acetate is a synthetic form of vitamin E, known for its antioxidant properties and skin conditioning effects. It is generally considered safe for topical use and has not been associated with significant irritation or comedogenic potential."
+  },
+  {
+    "id": 244,
+    "name": "Glyceryl Stearate SE",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Glyceryl Stearate SE is a common emulsifier used in cosmetics. It is generally considered safe and well-tolerated by the skin. It is not known to be comedogenic or irritating."
+  },
+  {
+    "id": 117,
+    "name": "Squalane",
+    "irritancy": 0,
+    "comedogenicity": 0,
+    "reasoning": "Squalane is a naturally occurring lipid derived from squalene. It is generally well-tolerated and considered non-irritating and non-comedogenic."
+  },
+  {
+    "id": 31,
+    "name": "Laureth-23",
+    "irritancy": 1,
+    "comedogenicity": 2,
+    "reasoning": "Laureth-23 is a surfactant derived from fatty alcohols. It is generally considered to be a mild surfactant with potential for mild irritation. Its comedogenic potential is moderate due to its ability to dissolve sebum and potentially clog pores, but it is not considered a strong comedogenic agent."
+  },
+  {
+    "id": 2924,
+    "name": "PEG-40 Castor Oil",
+    "irritancy": 1,
+    "comedogenicity": 0,
+    "reasoning": "PEG-40 Castor Oil is generally considered a low-irritant and non-comedogenic ingredient. It is a fatty oil derived from castor beans, known for its emollient and moisturizing properties. While it can be a potential irritant for some individuals, especially in high concentrations, it is generally well-tolerated."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 386,
+    "name": "Oenothera Biennis Oil",
+    "irritancy": 0,
+    "comedogenicity": 3
+  },
+  {
+    "id": 954,
+    "name": "Sodium Chondroitin Sulfate",
+    "irritancy": 0,
+    "comedogenicity": 0
+  },
+  {
+    "id": 292,
+    "name": "Cholesterol",
+    "irritancy": 0,
+    "comedogenicity": 0
+  },
+  {
+    "id": 2246,
+    "name": "Caprylic Acid",
+    "irritancy": 0,
+    "comedogenicity": 1
+  },
+  {
+    "id": 1632,
+    "name": "Papain",
+    "irritancy": 0,
+    "comedogenicity": 3
+  },
+  {
+    "id": 2836,
+    "name": "Propylene Glycol Dicaprylate/\u200bDicaprate",
+    "irritancy": 0,
+    "comedogenicity": 2
+  },
+  {
+    "id": 530,
+    "name": "Ethylhexyl Salicylate",
+    "irritancy": 0,
+    "comedogenicity": 2
+  },
+  {
+    "id": 5,
+    "name": "Polysorbate 20",
+    "irritancy": 1,
+    "comedogenicity": 2
+  },
+  {
+    "id": 1226,
+    "name": "Ci 77007",
+    "irritancy": 0,
+    "comedogenicity": 0
+  },
+  {
+    "id": 60,
+    "name": "Helianthus Annuus Seed Oil",
+    "irritancy": 0,
+    "comedogenicity": 3
+  },
+  {
+    "id": 93,
+    "name": "Polysorbate 80",
+    "irritancy": 0,
+    "comedogenicity": 1
+  },
+  {
+    "id": 34,
+    "name": "Triethanolamine",
+    "irritancy": 0,
+    "comedogenicity": 1
+  },
+  {
+    "id": 142,
+    "name": "Dimethicone",
+    "irritancy": 0,
+    "comedogenicity": 1
+  },
+  {
+    "id": 2185,
+    "name": "Orbignya Oleifera Seed Oil",
+    "irritancy": 0,
+    "comedogenicity": 3
+  },
+  {
+    "id": 1197,
+    "name": "Cetyl Acetate",
+    "irritancy": 0,
+    "comedogenicity": 2
+  },
+  {
+    "id": 92,
+    "name": "Tocopheryl Acetate",
+    "irritancy": 0,
+    "comedogenicity": 2
+  },
+  {
+    "id": 244,
+    "name": "Glyceryl Stearate SE",
+    "irritancy": 0,
+    "comedogenicity": 1
+  },
+  {
+    "id": 117,
+    "name": "Squalane",
+    "irritancy": 0,
+    "comedogenicity": 2
+  },
+  {
+    "id": 31,
+    "name": "Laureth-23",
+    "irritancy": 4,
+    "comedogenicity": 5
+  },
+  {
+    "id": 2924,
+    "name": "PEG-40 Castor Oil",
+    "irritancy": 0,
+    "comedogenicity": 1
+  }
+]
