@@ -8,3 +8,6 @@ Pillow
 huggingface_hub
 pyarrow
 ipython
+numpy
+peft
+scikit-learn
