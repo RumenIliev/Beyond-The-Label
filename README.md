@@ -6,6 +6,8 @@ The goal of this multimodal application is to help users better understand the i
 
 ## System Architecture
 
+![System Architecture](figures/system_architecture.jpeg)
+
 This illustration shows the implemented application, the separate ingredient rating prediction experiment and the planned future improvements.
 
 ## Repository Structure
@@ -18,9 +20,11 @@ Beyond-The-Label/
 |-- notebooks/
 |     |-- cosmetic_label_analysis.ipynb
 |     |-- Scoring_wLoRA.ipynb
-|-- images/
+|-- user_images/
 |     |-- IMG_5215.jpeg
 |     |-- IMG_5215.png
+|-- figures/
+|     |-- system_architecture.jpeg
 |-- data/
 |     |-- qwen_evaluation_samples.csv
 |     |-- ingredients.csv
