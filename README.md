@@ -61,7 +61,7 @@ Beyond-The-Label/
 
 ## Getting Started
 
-The notebooks can be open and executed in Google Colab. A GPU runtime is recommended.
+The notebooks can be opened and executed in Google Colab. A GPU runtime is recommended.
 
 #### Product Explanation:
 
