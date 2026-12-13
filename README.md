@@ -13,27 +13,27 @@ This illustration shows the implemented application, the separate ingredient rat
 ## Repository Structure
 ```
 Beyond-The-Label/
-|-- README.md
-|-- LICENSE
-|-- .gitignore
-|-- requirements.txt
-|-- notebooks/
-|     |-- cosmetic_label_analysis.ipynb
-|     |-- Scoring_wLoRA.ipynb
-|-- user_images/
-|     |-- IMG_5215.jpeg
-|     |-- IMG_5215.png
+|-- data/
+|     |-- ingredients.csv
+|     |-- qwen_evaluation_samples.csv
 |-- figures/
 |     |-- system_architecture.jpeg
-|-- data/
-|     |-- qwen_evaluation_samples.csv
-|     |-- ingredients.csv
+|-- notebooks/
+|     |-- Scoring_wLoRA.ipynb
+|     |-- cosmetic_label_analysis.ipynb
 |-- results/
 |     |-- qwen_quality_50_images.csv
 |     |-- qwen_results_50_images.csv
 |     |-- qwen_timing_50_images.csv
 |     |-- results_normal
 |     |-- results_sft
+|-- user_images/
+|     |-- IMG_5215.jpeg
+|     |-- IMG_5215.png
+|-- .gitignore
+|-- LICENSE
+|-- README.md
+|-- requirements.txt
 |-- report/
       |-- beyond_the_label.pdf
 ```
