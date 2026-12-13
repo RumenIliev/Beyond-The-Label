@@ -63,7 +63,7 @@ Beyond-The-Label/
 
 The notebooks can be open and executed in Google Colab. A GPU runtime is recommended.
 
-### Product Explanation
+#### Product Explanation
 
 - Add your Hugging Face token as `HUGGINGFACE_API_KEY`.
 - In Cell 5, set `use_uploaded_photo` to `True` to upload your own cosmetic label image, or leave it set to `False` to use the predefined product examples.
