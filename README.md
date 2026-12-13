@@ -68,7 +68,7 @@ The notebooks can be open and executed in Google Colab. A GPU runtime is recomme
 - Add your Hugging Face token as `HUGGINGFACE_API_KEY`.
 - In Cell 5, set `use_uploaded_photo` to `True` to upload your own cosmetic label image, or leave it set to `False` to use the predefined product examples.
 
-Note: Running the full benchmark in Qwen Inference-Time Optimization takes approximately 3.5 hours on an NVIDIA T4 GPU
+Note: Running the full benchmark in Qwen Inference-Time Optimization section takes approximately 3.5 hours on an NVIDIA T4 GPU.
 
 ### Project Report
 
