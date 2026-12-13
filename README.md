@@ -65,10 +65,14 @@ The notebooks can be opened and executed in Google Colab. A GPU runtime is recom
 
 #### Product Explanation:
 
-- Add your Hugging Face token as `HUGGINGFACE_API_KEY`.
-- In Cell 5, set `use_uploaded_photo` to `True` to upload your own cosmetic label image, or leave it set to `False` to use the predefined product examples.
+1. Open [cosmetic_label_analysis.ipynb](notebooks/cosmetic_label_analysis.ipynb) in Google Colab.
+2. Select a GPU runtime.
+3. Add your Hugging Face token to Colab Secrets as `HUGGINGFACE_API_KEY`.
+4. In Cell 5, set `use_uploaded_photo` to `True` to upload your own cosmetic label image, or leave it set to `False` to use the predefined product examples.
 
-Note: Running the full benchmark in Qwen Inference-Time Optimization section takes approximately 3.5 hours on an NVIDIA T4 GPU.
+Note:
+- The four code cells in the optional Qwen Inference-Time Optimization section can be skipped if you want only to test the application.
+- Running these four cells takes approximately 3.5 hours on an NVIDIA T4 GPU.
 
 ### Project Report
 
