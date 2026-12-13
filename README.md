@@ -1,7 +1,14 @@
 # Beyond-The-Label
 Multimodal Generative AI for Cosmetic Ingredient Extraction and Analysis
 
-### Structure:
+## Overview
+The goal of this multimodal application is to help users better understand the ingredients of cosmetic products directly from images of their labels. The application combines a vision-language model (VLM), a large language model (LLM) and an external ingredient database to extract ingredient lists, retrieve available information and generate explanations in simple language.
+
+## System Architecture
+
+This illustration shows the implemented application, the separate ingredient rating prediction experiment and the planned future improvements.
+
+## Repository Structure
 ```
 Beyond-The-Label/
 |-- README.md
@@ -26,3 +33,39 @@ Beyond-The-Label/
 |-- report/
       |-- beyond_the_label.pdf
 ```
+
+## Datasets and Models
+
+### Datasets
+
+- [Open Beauty Facts](https://huggingface.co/datasets/openfoodfacts/product-database) - cosmetic label images and reference ingredient transcriptions.
+- [The Beauty API](https://huggingface.co/datasets/thebeautyapi/beautyproducts) - ingredient names, functions, irritancy and comedogenicity ratings.
+
+### Models
+
+**Product Explanation:**
+
+- Qwen3-VL-2B-Instruct
+- Gemma-2-2B-IT
+
+**Ingredient Rating Prediction:**
+
+- Gemma-2-2B-IT
+- Qwen2.5-1.5B-Instruct
+- Granite-3.2-2B-Instruct
+- Ministral-3-3B-Instruct-2512
+
+## Getting Started
+
+The notebooks can be open and executed in Google Colab. A GPU runtime is recommended.
+
+### Product Explanation
+
+- Add your Hugging Face token as `HUGGINGFACE_API_KEY`.
+- In Cell 5, set `use_uploaded_photo` to `True` to upload your own cosmetic label image, or leave it set to `False` to use the predefined product examples.
+
+Note: Running the full benchmark in Qwen Inference-Time Optimization takes approximately 3.5 hours on an NVIDIA T4 GPU
+
+### Project Report
+
+The methodology, system architecture, experimental results and future work are described in our [project report](report/beyond_the_label.pdf).
