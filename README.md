@@ -74,6 +74,12 @@ Note:
 - The four code cells in the optional Qwen Inference-Time Optimization section can be skipped if you want only to test the application.
 - Running these four cells takes approximately 3.5 hours on an NVIDIA T4 GPU.
 
+#### Score Ratings
+
+1. In cell 3, uncomment the line of the language model you want to try out. You can also add a new model, but it might require some additional changes or a Hugging Face token.
+2. In cell 5, you can either work with filtered or unfiltered data by uncommenting/commenting the respective lines.
+3. Once you selected your model and data, you can simply run the full notebook.
+
 ### Project Report
 
 The methodology, system architecture, experimental results and future work are described in our [project report](report/beyond_the_label.pdf).
