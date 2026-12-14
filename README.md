@@ -21,6 +21,8 @@ Beyond-The-Label/
 |-- notebooks/
 |     |-- Scoring_wLoRA.ipynb
 |     |-- cosmetic_label_analysis.ipynb
+|-- report/
+      |-- beyond_the_label.pdf
 |-- results/
 |     |-- qwen_quality_50_images.csv
 |     |-- qwen_results_50_images.csv
@@ -34,8 +36,6 @@ Beyond-The-Label/
 |-- LICENSE
 |-- README.md
 |-- requirements.txt
-|-- report/
-      |-- beyond_the_label.pdf
 ```
 
 ## Datasets and Models
